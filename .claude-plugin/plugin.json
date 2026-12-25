@@ -1,0 +1,12 @@
+{
+  "name": "calcinate",
+  "description": "Calcination, Stage 1 of the Magnum Opus: burn project bloat to reveal essence. Declare three-layer intent, run four parallel scans, remove item by item with verify and git revert.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/calcinate-skills",
+  "repository": "https://github.com/HermeticOrmus/calcinate-skills",
+  "license": "MIT",
+  "keywords": ["calcination", "magnum-opus", "dead-code", "cleanup", "skills"]
+}
