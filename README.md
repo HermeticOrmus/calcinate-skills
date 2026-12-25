@@ -21,6 +21,8 @@
 
 > *"That which does not serve the Work must burn."*
 
+Install with one line: see [Install](#install).
+
 ## What is Calcination?
 
 The destructive operation. It does not add features. It does not refactor for elegance. It identifies what doesn't belong and burns it — anchored to a declared intent.
@@ -62,11 +64,46 @@ Four parallel scans:
 
 ## Install
 
+One line, as a Claude Code plugin:
+
+```bash
+claude plugin install calcinate --marketplace HermeticOrmus/calcinate-skills
+```
+
+This adds the repo as a marketplace and installs its one plugin. The skill is then `/calcinate:calcinate`.
+
+The same in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/calcinate-skills
+claude plugin install calcinate@calcinate-skills
+```
+
+For other agents, with the [`skills` CLI](https://skills.sh/docs), run in your project:
+
+```bash
+npx skills add HermeticOrmus/calcinate-skills
+```
+
+It copies the skill to `.agents/skills/calcinate` in that project and links it for Claude Code.
+
+### Manual install
+
+Take only the `CLAUDE.md`:
+
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/calcinate-skills/main/CLAUDE.md
 ```
 
-Or as a [Claude Code skill](skills/calcinate/) or [Cursor rule](.cursor/rules/calcinate.mdc).
+Or copy the skill folder by hand:
+
+```bash
+git clone https://github.com/HermeticOrmus/calcinate-skills
+mkdir -p ~/.claude/skills
+cp -r calcinate-skills/skills/calcinate ~/.claude/skills/
+```
+
+Or use the [Cursor rule](.cursor/rules/calcinate.mdc).
 
 ## When to use
 
